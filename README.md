@@ -62,9 +62,6 @@ Desarrollador de software y web. Me gusta crear proyectos desde cero, aprender t
 <a href="https://github.com/JuanDiegoMolina"><img src="https://img.shields.io/badge/GITHUB-000000?style=for-the-badge&logo=github&logoColor=white" /></a>
 <a href="https://www.linkedin.com/in/juan-diego-molina-jiménez-846531385"><img src="https://img.shields.io/badge/LINKEDIN-000000?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 <a href="mailto:juandiegomolinajimenez1@gmail.com"><img src="https://img.shields.io/badge/CORREO-000000?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-
 <br/><br/>
-
 <img src="https://komarev.com/ghpvc/?username=JuanDiegoMolina&label=VISITAS&color=000000&style=flat-square" />
-
 </div>

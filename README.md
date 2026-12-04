@@ -85,22 +85,7 @@ $ cat juan_diego.json
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:ff00ff,100:00fff7&height=3" width="100%" />
 
-<h2 align="center">🛰️ <code>&gt; projects --featured</code></h2>
-
-<div align="center">
-
-<a href="https://github.com/JuanDiegoMolina/APPWEB">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=JuanDiegoMolina&repo=REPO_1&bg_color=0d0221&title_color=00fff7&text_color=ffffff&icon_color=ff00ff&border_color=ff00ff&border_radius=14" />
-</a>
-<a href="https://github.com/JuanDiegoMolina/Proyecto-Ursina">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=JuanDiegoMolina&repo=REPO_2&bg_color=0d0221&title_color=00fff7&text_color=ffffff&icon_color=ff00ff&border_color=00fff7&border_radius=14" />
-</a>
-
-</div>
-
 <br/>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:ff00ff,100:00fff7&height=3" width="100%" />
 
 <h2 align="center"> <code>&gt; contact --open</code></h2>
 

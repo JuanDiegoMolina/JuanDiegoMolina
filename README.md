@@ -16,7 +16,7 @@
 
 ## ABOUT
 
-Desarrollador de software y web. Me gusta crear proyectos desde cero, aprender tecnologías nuevas y mejorar como programador.
+Desarrollador de **software** y **web**. Me gusta **crear proyectos desde cero**, **aprender tecnologías nuevas** y **mejorar como programador**. Actualmente me estoy formando en un **Ciclo Superior de DAM (Desarrollo de aplicaciones multiplataformas)**.
 
 <br/>
 

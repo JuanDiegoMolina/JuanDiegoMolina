@@ -106,10 +106,10 @@ $ cat juan_diego.json
 
 <div align="center">
 
-<a href="https://www.linkedin.com/in/TU_USUARIO">
+<a href="https://www.linkedin.com/in/juan-diego-molina-jiménez-846531385">
   <img src="https://img.shields.io/badge/LinkedIn-0d0221?style=for-the-badge&logo=linkedin&logoColor=00fff7&color=0d0221&labelColor=0d0221" />
 </a>
-<a href="mailto:TU_CORREO@gmail.com">
+<a href="mailto:juandiegomolinajimenez1@gmail.com">
   <img src="https://img.shields.io/badge/Email-0d0221?style=for-the-badge&logo=gmail&logoColor=ff00ff&color=0d0221&labelColor=0d0221" />
 </a>
 <a href="https://github.com/JuanDiegoMolina">

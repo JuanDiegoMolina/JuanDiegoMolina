@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" width="1200" height="360" role="img" aria-label="Juan Diego - Software, redes y datos">
+<defs>
+  <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="1.5" cy="1.5" r="1" fill="#ffffff" fill-opacity="0.12"/></pattern>
+</defs>
+<rect width="1200" height="360" fill="#000"/>
+<rect width="1200" height="360" fill="url(#dots)"/>
+<rect x="20" y="20" width="1160" height="320" fill="none" stroke="#fff" stroke-opacity="0.22" stroke-width="1"/>
+<path d="M20 38 L20 20 L38 20" fill="none" stroke="#fff" stroke-width="2"/>
+<path d="M1180 38 L1180 20 L1162 20" fill="none" stroke="#fff" stroke-width="2"/>
+<path d="M20 322 L20 340 L38 340" fill="none" stroke="#fff" stroke-width="2"/>
+<path d="M1180 322 L1180 340 L1162 340" fill="none" stroke="#fff" stroke-width="2"/>
+<rect x="568" y="92" width="64" height="4" fill="#fff"/>
+<g font-family="Helvetica Neue, Helvetica, Arial, sans-serif" text-anchor="middle">
+  <text x="600" y="218" font-size="112" font-weight="800" letter-spacing="3"><tspan fill="#fff">JUAN</tspan><tspan dx="34" fill="none" stroke="#fff" stroke-width="2">DIEGO</tspan></text>
+  <text x="603" y="278" font-size="17" letter-spacing="8" fill="#9a9a9a">SOFTWARE  /  REDES  /  DATOS</text>
+</g>
+<rect x="468" y="304" width="264" height="1" fill="#fff" fill-opacity="0.35"/>
+</svg>

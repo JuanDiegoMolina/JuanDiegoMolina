@@ -9,7 +9,6 @@
 </a>
 
 <br/><br/>
-
 <img src="https://komarev.com/ghpvc/?username=JuanDiegoMolina&label=VISITAS&color=ff00ff&style=for-the-badge&labelColor=0d0221" />
 <img src="https://img.shields.io/github/followers/JuanDiegoMolina?style=for-the-badge&color=00fff7&labelColor=0d0221&logo=github&logoColor=00fff7" />
 <img src="https://img.shields.io/github/stars/JuanDiegoMolina?style=for-the-badge&color=ff00ff&labelColor=0d0221&logo=github&logoColor=ff00ff" />
@@ -20,18 +19,18 @@
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:ff00ff,100:00fff7&height=3" width="100%" />
 
-<h2 align="center">🧠 <code>&gt; whoami</code></h2>
+<h2 align="center"> <code>&gt; whoami</code></h2>
 
-<div align="center">
+<div align="left">
 
 ```bash
 $ cat juan_diego.json
 {
   "nombre":   "Juan Diego",
-  "rol":      "Desarrollador de software y web 💻",
-  "mision":   "Seguir mejorando como programador 🎯",
-  "actitud":  "Siempre aprendiendo nuevas tecnologías 🚀",
-  "pasion":   "Crear proyectos y darles vida ⚡"
+  "rol":      "Desarrollador de software y web ",
+  "mision":   "Seguir mejorando como programador ",
+  "actitud":  "Siempre aprendiendo nuevas tecnologías ",
+  "pasion":   "Crear proyectos y darles vida "
 }
 ```
 
@@ -39,10 +38,10 @@ $ cat juan_diego.json
 
 <table align="center">
   <tr>
-    <td align="center" width="25%">💻<br/><b>Creador</b><br/><sub>Me gusta desarrollar proyectos desde cero</sub></td>
-    <td align="center" width="25%">🚀<br/><b>Curioso</b><br/><sub>Siempre aprendiendo nuevas tecnologías</sub></td>
-    <td align="center" width="25%">🔧<br/><b>Versátil</b><br/><sub>Desarrollo de software y web</sub></td>
-    <td align="center" width="25%">🎯<br/><b>Con meta</b><br/><sub>Seguir mejorando como programador</sub></td>
+    <td align="center" width="25%"><br/><b>Creador</b><br/><sub>Me gusta desarrollar proyectos desde cero</sub></td>
+    <td align="center" width="25%"><br/><b>Curioso</b><br/><sub>Siempre aprendiendo nuevas tecnologías</sub></td>
+    <td align="center" width="25%"><br/><b>Versátil</b><br/><sub>Desarrollo de software y web</sub></td>
+    <td align="center" width="25%"><br/><b>Con meta</b><br/><sub>Seguir mejorando como programador</sub></td>
   </tr>
 </table>
 
@@ -50,33 +49,33 @@ $ cat juan_diego.json
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:ff00ff,100:00fff7&height=3" width="100%" />
 
-<h2 align="center">⚡ <code>&gt; stack --list</code></h2>
+<h2 align="center"⚡ <code>&gt; stack --list</code></h2>
 
 <table align="center">
   <tr>
     <td align="center" width="50%">
-      <b>🖥️ Sistemas y terminal</b><br/><br/>
+      <b> Sistemas y terminal</b><br/><br/>
       <img src="https://skillicons.dev/icons?i=windows,powershell,ubuntu,bash&theme=dark" />
     </td>
     <td align="center" width="50%">
-      <b>👨‍💻 Lenguajes</b><br/><br/>
+      <b> Lenguajes</b><br/><br/>
       <img src="https://skillicons.dev/icons?i=java,py,html,css&theme=dark" />
     </td>
   </tr>
   <tr>
     <td align="center" width="50%">
-      <b>🗄️ Bases de datos</b><br/><br/>
+      <b> Bases de datos</b><br/><br/>
       <img src="https://skillicons.dev/icons?i=mysql&theme=dark" />
       <img src="https://img.shields.io/badge/SQL-ff00ff?style=for-the-badge&labelColor=0d0221&color=ff00ff" height="48" />
     </td>
     <td align="center" width="50%">
-      <b>🛠️ Herramientas</b><br/><br/>
+      <b> Herramientas</b><br/><br/>
       <img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark" />
     </td>
   </tr>
   <tr>
     <td align="center" colspan="2">
-      <b>🌐 Redes</b><br/><br/>
+      <b> Redes</b><br/><br/>
       <img src="https://img.shields.io/badge/Cisco-00fff7?style=for-the-badge&logo=cisco&logoColor=0d0221&labelColor=0d0221&color=00fff7" height="48" />
     </td>
   </tr>
@@ -88,22 +87,13 @@ $ cat juan_diego.json
 
 <h2 align="center">🛰️ <code>&gt; projects --featured</code></h2>
 
-<!-- ✏️ Cambia REPO_1, REPO_2... por los nombres reales de tus repositorios -->
-
 <div align="center">
 
-<a href="https://github.com/JuanDiegoMolina/REPO_1">
+<a href="https://github.com/JuanDiegoMolina/APPWEB">
   <img src="https://github-readme-stats.vercel.app/api/pin/?username=JuanDiegoMolina&repo=REPO_1&bg_color=0d0221&title_color=00fff7&text_color=ffffff&icon_color=ff00ff&border_color=ff00ff&border_radius=14" />
 </a>
-<a href="https://github.com/JuanDiegoMolina/REPO_2">
+<a href="https://github.com/JuanDiegoMolina/Proyecto-Ursina">
   <img src="https://github-readme-stats.vercel.app/api/pin/?username=JuanDiegoMolina&repo=REPO_2&bg_color=0d0221&title_color=00fff7&text_color=ffffff&icon_color=ff00ff&border_color=00fff7&border_radius=14" />
-</a>
-
-<a href="https://github.com/JuanDiegoMolina/REPO_3">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=JuanDiegoMolina&repo=REPO_3&bg_color=0d0221&title_color=00fff7&text_color=ffffff&icon_color=ff00ff&border_color=00fff7&border_radius=14" />
-</a>
-<a href="https://github.com/JuanDiegoMolina/REPO_4">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=JuanDiegoMolina&repo=REPO_4&bg_color=0d0221&title_color=00fff7&text_color=ffffff&icon_color=ff00ff&border_color=ff00ff&border_radius=14" />
 </a>
 
 </div>
@@ -112,16 +102,14 @@ $ cat juan_diego.json
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:ff00ff,100:00fff7&height=3" width="100%" />
 
-<h2 align="center">📡 <code>&gt; contact --open</code></h2>
-
-<!-- ✏️ Sustituye TU_USUARIO y TU_CORREO por tus datos reales -->
+<h2 align="center"> <code>&gt; contact --open</code></h2>
 
 <div align="center">
 
-<a href="https://www.linkedin.com/in/TU_USUARIO">
+<a href="https://www.linkedin.com/in/juan-diego-molina-jiménez-846531385">
   <img src="https://img.shields.io/badge/LinkedIn-00fff7?style=for-the-badge&logo=linkedin&logoColor=0d0221&labelColor=0d0221&color=00fff7" />
 </a>
-<a href="mailto:TU_CORREO@gmail.com">
+<a href="mailto:juandiegomolinajimenez1@gmail.com">
   <img src="https://img.shields.io/badge/Email-ff00ff?style=for-the-badge&logo=gmail&logoColor=0d0221&labelColor=0d0221&color=ff00ff" />
 </a>
 <a href="https://github.com/JuanDiegoMolina">
@@ -130,11 +118,7 @@ $ cat juan_diego.json
 
 <br/><br/>
 
-```
-⚡ "El código es poesía en movimiento." ⚡
-```
-
-⭐ **¡Gracias por visitar mi perfil!** ⭐
+ **¡Gracias por visitar mi perfil!** 
 
 </div>
 

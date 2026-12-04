@@ -38,10 +38,10 @@ $ cat juan_diego.json
 
 <table align="center">
   <tr>
-    <td align="center" width="25%"><br/><b>Creador</b><br/><sub>Me gusta desarrollar proyectos desde cero</sub></td>
-    <td align="center" width="25%"><br/><b>Curioso</b><br/><sub>Siempre aprendiendo nuevas tecnologías</sub></td>
-    <td align="center" width="25%"><br/><b>Versátil</b><br/><sub>Desarrollo de software y web</sub></td>
-    <td align="center" width="25%"><br/><b>Con meta</b><br/><sub>Seguir mejorando como programador</sub></td>
+    <td align="center" width="25%"><b>Creador</b><br/><sub>Me gusta desarrollar proyectos desde cero</sub></td>
+    <td align="center" width="25%"><b>Curioso</b><br/><sub>Siempre aprendiendo nuevas tecnologías</sub></td>
+    <td align="center" width="25%"><b>Versátil</b><br/><sub>Desarrollo de software y web</sub></td>
+    <td align="center" width="25%"><b>Con meta</b><br/><sub>Seguir mejorando como programador</sub></td>
   </tr>
 </table>
 

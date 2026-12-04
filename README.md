@@ -41,21 +41,26 @@ $ cat juan_diego.json
 
 <div align="center">
 
+**Sistemas y terminal**
+
+<img src="https://skillicons.dev/icons?i=windows,powershell,ubuntu,bash&theme=dark" />
+
 **Lenguajes**
 
-<img src="https://skillicons.dev/icons?i=java,python,js,ts,html,css&theme=dark" />
+<img src="https://skillicons.dev/icons?i=java,py,html,css&theme=dark" />
 
 **Bases de datos**
 
-<img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb&theme=dark" />
-
-**Frameworks**
-
-<img src="https://skillicons.dev/icons?i=spring,react,django&theme=dark" />
+<img src="https://skillicons.dev/icons?i=mysql&theme=dark" />
+<img src="https://img.shields.io/badge/SQL-0d0221?style=for-the-badge&logoColor=00fff7&labelColor=0d0221&color=ff00ff" height="48" />
 
 **Herramientas**
 
 <img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark" />
+
+**Redes**
+
+<img src="https://img.shields.io/badge/Cisco-0d0221?style=for-the-badge&logo=cisco&logoColor=00fff7&labelColor=0d0221&color=00fff7" height="48" />
 
 </div>
 
@@ -106,10 +111,10 @@ $ cat juan_diego.json
 
 <div align="center">
 
-<a href="https://www.linkedin.com/in/juan-diego-molina-jiménez-846531385">
+<a href="https://www.linkedin.com/in/TU_USUARIO">
   <img src="https://img.shields.io/badge/LinkedIn-0d0221?style=for-the-badge&logo=linkedin&logoColor=00fff7&color=0d0221&labelColor=0d0221" />
 </a>
-<a href="mailto:juandiegomolinajimenez1@gmail.com">
+<a href="mailto:TU_CORREO@gmail.com">
   <img src="https://img.shields.io/badge/Email-0d0221?style=for-the-badge&logo=gmail&logoColor=ff00ff&color=0d0221&labelColor=0d0221" />
 </a>
 <a href="https://github.com/JuanDiegoMolina">
@@ -127,7 +132,6 @@ $ cat juan_diego.json
 ```
 
 ⭐ **¡Gracias por visitar mi perfil!** ⭐
-
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=120&section=footer" width="100%" />
 
 </div>

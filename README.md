@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:ff00ff,50:7b2ff7,100:00fff7&height=260&section=header&text=Juan%20Diego&fontSize=76&fontColor=ffffff&fontAlignY=36&stroke=0d0221&strokeWidth=2&desc=%2F%2F%20DEV%20%E2%80%A2%20CODE%20%E2%80%A2%20FUTURE&descSize=22&descColor=ffffff&descAlignY=58&animation=twinkling" width="100%" />
+<img src="banner.svg" alt="Juan Diego - Dev, Code, Future" width="100%" />
 
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3200&pause=900&color=00FFF7&center=true&vCenter=true&width=700&height=60&lines=%F0%9F%91%8B+%C2%A1Hola%2C+soy+Juan+Diego!;%F0%9F%92%BB+Desarrollador+apasionado+por+la+tecnolog%C3%ADa;%F0%9F%9A%80+Siempre+aprendiendo+cosas+nuevas;%E2%98%95+Java+%E2%80%A2+%F0%9F%90%8D+Python+%E2%80%A2+%F0%9F%8C%90+Web+%E2%80%A2+%F0%9F%94%8C+Redes" alt="Typing SVG" />

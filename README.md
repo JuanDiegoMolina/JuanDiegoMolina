@@ -86,31 +86,6 @@ $ cat juan_diego.json
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:ff00ff,100:00fff7&height=3" width="100%" />
 
-<h2 align="center">📊 <code>&gt; stats --github</code></h2>
-
-<div align="center">
-
-<img height="195" src="https://github-readme-stats.vercel.app/api?username=JuanDiegoMolina&show_icons=true&bg_color=0d0221&title_color=00fff7&icon_color=ff00ff&text_color=ffffff&ring_color=ff00ff&border_color=ff00ff&border_radius=14&count_private=true" />
-<img height="195" src="https://github-readme-stats.vercel.app/api/top-langs/?username=JuanDiegoMolina&layout=donut-vertical&bg_color=0d0221&title_color=00fff7&text_color=ffffff&border_color=00fff7&border_radius=14&langs_count=6" />
-
-<br/><br/>
-
-<img src="https://streak-stats.demolab.com?user=JuanDiegoMolina&background=0D0221&ring=FF00FF&fire=00FFF7&currStreakLabel=00FFF7&sideLabels=FF00FF&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=9E9E9E&stroke=FF00FF55&border=FF00FF&borderRadius=14" />
-
-<br/><br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=JuanDiegoMolina&bg_color=0d0221&color=00fff7&line=ff00ff&point=ffffff&area=true&area_color=ff00ff&hide_border=true&radius=14&title_color=ff00ff" width="95%" />
-
-<br/><br/>
-
-<img src="https://github-profile-trophy.vercel.app/?username=JuanDiegoMolina&theme=radical&no-frame=true&no-bg=true&margin-w=12&column=7" />
-
-</div>
-
-<br/>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:ff00ff,100:00fff7&height=3" width="100%" />
-
 <h2 align="center">🛰️ <code>&gt; projects --featured</code></h2>
 
 <!-- ✏️ Cambia REPO_1, REPO_2... por los nombres reales de tus repositorios -->

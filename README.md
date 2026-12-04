@@ -1,110 +1,70 @@
-<!-- ═══════════════ CYBERPUNK PROFILE · Juan Diego ═══════════════ -->
+<div align="center">
 
-<div align="left">
+<img src="banner-minimal.svg" alt="Juan Diego - Software, redes y datos" width="100%" />
 
-<img src="banner.svg" alt="Juan Diego - Dev, Code, Future" width="100%" />
+<br/>
 
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3200&pause=900&color=00FFF7&center=true&vCenter=true&width=700&height=60&lines=%F0%9F%91%8B+%C2%A1Hola%2C+soy+Juan+Diego!;%F0%9F%92%BB+Desarrollador+apasionado+por+la+tecnolog%C3%ADa;%F0%9F%9A%80+Siempre+aprendiendo+cosas+nuevas;%E2%98%95+Java+%E2%80%A2+%F0%9F%90%8D+Python+%E2%80%A2+%F0%9F%8C%90+Web+%E2%80%A2+%F0%9F%94%8C+Redes" alt="Typing SVG" />
-</a>
-
-<br/><br/>
-<img src="https://komarev.com/ghpvc/?username=JuanDiegoMolina&label=VISITAS&color=ff00ff&style=for-the-badge&labelColor=0d0221" />
-<img src="https://img.shields.io/github/followers/JuanDiegoMolina?style=for-the-badge&color=00fff7&labelColor=0d0221&logo=github&logoColor=00fff7" />
-<img src="https://img.shields.io/github/stars/JuanDiegoMolina?style=for-the-badge&color=ff00ff&labelColor=0d0221&logo=github&logoColor=ff00ff" />
+<img src="https://img.shields.io/badge/SOFTWARE-000000?style=for-the-badge" />
+<img src="https://img.shields.io/badge/WEB-000000?style=for-the-badge" />
+<img src="https://img.shields.io/badge/REDES-000000?style=for-the-badge" />
+<img src="https://img.shields.io/badge/BASES%20DE%20DATOS-000000?style=for-the-badge" />
+<img src="https://img.shields.io/badge/AUTOMATIZACI%C3%93N-000000?style=for-the-badge" />
 
 </div>
 
 <br/>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:ff00ff,100:00fff7&height=3" width="100%" />
+## ABOUT
 
-<h2 align="left"> <code>&gt; whoami</code></h2>
-
-<div align="left">
-
-```bash
-$ cat juan_diego.json
-{
-  "nombre":   "Juan Diego",
-  "rol":      "Desarrollador de software y web ",
-  "mision":   "Seguir mejorando como programador ",
-  "actitud":  "Siempre aprendiendo nuevas tecnologías ",
-  "pasion":   "Crear proyectos y darles vida "
-}
-```
-
-</div>
-
-<table align="left">
-  <tr>
-    <td align="left" width="25%"><b>Creador</b><br/><sub>Me gusta desarrollar proyectos desde cero</sub></td>
-    <td align="left" width="25%"><b>Curioso</b><br/><sub>Siempre aprendiendo nuevas tecnologías</sub></td>
-    <td align="left" width="25%"><b>Versátil</b><br/><sub>Desarrollo de software y web</sub></td>
-    <td align="left" width="25%"><b>Con meta</b><br/><sub>Seguir mejorando como programador</sub></td>
-  </tr>
-</table>
+Desarrollador de software y web. Me gusta crear proyectos desde cero, aprender tecnologías nuevas y mejorar como programador.
 
 <br/>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:ff00ff,100:00fff7&height=3" width="100%" />
+## STACK
 
-<h2 align="left"⚡ <code>&gt; stack --list</code></h2>
+<div align="center">
 
-<table align="left">
+<table>
   <tr>
-    <td align="left" width="50%">
-      <b> Sistemas y terminal</b><br/><br/>
-      <img src="https://skillicons.dev/icons?i=windows,powershell,ubuntu,bash&theme=dark" />
-    </td>
-    <td align="left" width="50%">
-      <b> Lenguajes</b><br/><br/>
+    <td align="center" width="50%"><b>LENGUAJES</b><br/><br/>
       <img src="https://skillicons.dev/icons?i=java,py,html,css&theme=dark" />
     </td>
+    <td align="center" width="50%"><b>SISTEMAS Y TERMINAL</b><br/><br/>
+      <img src="https://skillicons.dev/icons?i=windows,ubuntu,powershell,bash&theme=dark" />
+    </td>
   </tr>
   <tr>
-    <td align="left" width="50%">
-      <b> Bases de datos</b><br/><br/>
+    <td align="center" width="50%"><b>DATOS</b><br/><br/>
       <img src="https://skillicons.dev/icons?i=mysql&theme=dark" />
-      <img src="https://img.shields.io/badge/SQL-ff00ff?style=for-the-badge&labelColor=0d0221&color=ff00ff" height="48" />
+      <img src="https://img.shields.io/badge/SQL-000000?style=for-the-badge" height="44" />
     </td>
-    <td align="center" width="50%">
-      <b> Herramientas</b><br/><br/>
+    <td align="center" width="50%"><b>HERRAMIENTAS</b><br/><br/>
       <img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark" />
     </td>
   </tr>
   <tr>
-    <td align="left" colspan="2">
-      <b> Redes</b><br/><br/>
-      <img src="https://img.shields.io/badge/Cisco-00fff7?style=for-the-badge&logo=cisco&logoColor=0d0221&labelColor=0d0221&color=00fff7" height="48" />
+    <td align="center" colspan="2"><b>REDES</b><br/><br/>
+      <img src="https://img.shields.io/badge/CISCO-000000?style=for-the-badge&logo=cisco&logoColor=white" height="44" />
     </td>
   </tr>
 </table>
 
-<br/>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:ff00ff,100:00fff7&height=3" width="100%" />
+</div>
 
 <br/>
 
-<h2 align="left"> <code>&gt; contact --open</code></h2>
+<br/>
 
-<div align="left">
+## CONTACTO
 
-<a href="https://www.linkedin.com/in/juan-diego-molina-jiménez-846531385">
-  <img src="https://img.shields.io/badge/LinkedIn-00fff7?style=for-the-badge&logo=linkedin&logoColor=0d0221&labelColor=0d0221&color=00fff7" />
-</a>
-<a href="mailto:juandiegomolinajimenez1@gmail.com">
-  <img src="https://img.shields.io/badge/Email-ff00ff?style=for-the-badge&logo=gmail&logoColor=0d0221&labelColor=0d0221&color=ff00ff" />
-</a>
-<a href="https://github.com/JuanDiegoMolina">
-  <img src="https://img.shields.io/badge/GitHub-7b2ff7?style=for-the-badge&logo=github&logoColor=ffffff&labelColor=0d0221&color=7b2ff7" />
-</a>
+<div align="center">
+
+<a href="https://github.com/JuanDiegoMolina"><img src="https://img.shields.io/badge/GITHUB-000000?style=for-the-badge&logo=github&logoColor=white" /></a>
+<a href="https://www.linkedin.com/in/juan-diego-molina-jiménez-846531385"><img src="https://img.shields.io/badge/LINKEDIN-000000?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="mailto:juandiegomolinajimenez1@gmail.com"><img src="https://img.shields.io/badge/CORREO-000000?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 
 <br/><br/>
 
- **¡Gracias por visitar mi perfil!** 
+<img src="https://komarev.com/ghpvc/?username=JuanDiegoMolina&label=VISITAS&color=000000&style=flat-square" />
 
 </div>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00fff7,50:7b2ff7,100:ff00ff&height=140&section=footer&reversal=true" width="100%" />

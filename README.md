@@ -1,6 +1,6 @@
 <!-- ═══════════════ CYBERPUNK PROFILE · Juan Diego ═══════════════ -->
 
-<div align="center">
+<div align="left">
 
 <img src="banner.svg" alt="Juan Diego - Dev, Code, Future" width="100%" />
 
@@ -19,7 +19,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:ff00ff,100:00fff7&height=3" width="100%" />
 
-<h2 align="center"> <code>&gt; whoami</code></h2>
+<h2 align="left"> <code>&gt; whoami</code></h2>
 
 <div align="left">
 
@@ -36,12 +36,12 @@ $ cat juan_diego.json
 
 </div>
 
-<table align="center">
+<table align="left">
   <tr>
-    <td align="center" width="25%"><b>Creador</b><br/><sub>Me gusta desarrollar proyectos desde cero</sub></td>
-    <td align="center" width="25%"><b>Curioso</b><br/><sub>Siempre aprendiendo nuevas tecnologías</sub></td>
-    <td align="center" width="25%"><b>Versátil</b><br/><sub>Desarrollo de software y web</sub></td>
-    <td align="center" width="25%"><b>Con meta</b><br/><sub>Seguir mejorando como programador</sub></td>
+    <td align="left" width="25%"><b>Creador</b><br/><sub>Me gusta desarrollar proyectos desde cero</sub></td>
+    <td align="left" width="25%"><b>Curioso</b><br/><sub>Siempre aprendiendo nuevas tecnologías</sub></td>
+    <td align="left" width="25%"><b>Versátil</b><br/><sub>Desarrollo de software y web</sub></td>
+    <td align="left" width="25%"><b>Con meta</b><br/><sub>Seguir mejorando como programador</sub></td>
   </tr>
 </table>
 
@@ -49,21 +49,21 @@ $ cat juan_diego.json
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:ff00ff,100:00fff7&height=3" width="100%" />
 
-<h2 align="center"⚡ <code>&gt; stack --list</code></h2>
+<h2 align="left"⚡ <code>&gt; stack --list</code></h2>
 
-<table align="center">
+<table align="left">
   <tr>
-    <td align="center" width="50%">
+    <td align="left" width="50%">
       <b> Sistemas y terminal</b><br/><br/>
       <img src="https://skillicons.dev/icons?i=windows,powershell,ubuntu,bash&theme=dark" />
     </td>
-    <td align="center" width="50%">
+    <td align="left" width="50%">
       <b> Lenguajes</b><br/><br/>
       <img src="https://skillicons.dev/icons?i=java,py,html,css&theme=dark" />
     </td>
   </tr>
   <tr>
-    <td align="center" width="50%">
+    <td align="left" width="50%">
       <b> Bases de datos</b><br/><br/>
       <img src="https://skillicons.dev/icons?i=mysql&theme=dark" />
       <img src="https://img.shields.io/badge/SQL-ff00ff?style=for-the-badge&labelColor=0d0221&color=ff00ff" height="48" />
@@ -74,7 +74,7 @@ $ cat juan_diego.json
     </td>
   </tr>
   <tr>
-    <td align="center" colspan="2">
+    <td align="left" colspan="2">
       <b> Redes</b><br/><br/>
       <img src="https://img.shields.io/badge/Cisco-00fff7?style=for-the-badge&logo=cisco&logoColor=0d0221&labelColor=0d0221&color=00fff7" height="48" />
     </td>
@@ -87,9 +87,9 @@ $ cat juan_diego.json
 
 <br/>
 
-<h2 align="center"> <code>&gt; contact --open</code></h2>
+<h2 align="left"> <code>&gt; contact --open</code></h2>
 
-<div align="center">
+<div align="left">
 
 <a href="https://www.linkedin.com/in/juan-diego-molina-jiménez-846531385">
   <img src="https://img.shields.io/badge/LinkedIn-00fff7?style=for-the-badge&logo=linkedin&logoColor=0d0221&labelColor=0d0221&color=00fff7" />
